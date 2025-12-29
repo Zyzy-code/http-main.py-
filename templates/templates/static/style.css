@@ -1,0 +1,71 @@
+body {
+  background: #fff0f5;
+  font-family: "Comic Sans MS", cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background: white;
+  border-radius: 25px;
+  padding: 40px;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.4);
+}
+
+.emoji {
+  font-size: 3em;
+  animation: bounce 1.5s infinite;
+}
+
+h1 {
+  color: #ff4d94;
+  margin-top: 20px;
+}
+
+.smh {
+  font-size: 1.3em;
+  color: #888;
+  margin-top: 10px;
+}
+
+.dots span {
+  font-size: 2em;
+  animation: blink 1.4s infinite both;
+}
+
+.dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+/* Animations */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes blink {
+  0% { opacity: 0; }
+  20% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+  75% { transform: translateX(-3px); }
+  100% { transform: translateX(0); }
+}
+
+.shake {
+  animation: shake 1s infinite;
+}
